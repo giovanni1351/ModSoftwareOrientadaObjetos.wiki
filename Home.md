@@ -154,7 +154,7 @@ graph LR
 
 ---
 
-## Diagrama de Classes
+## Diagramas de Classes
 
 <img alt="image" src="https://github.com/user-attachments/assets/e4d9c97f-6b3c-4600-a9b8-8a22b0f32b03" />
 
@@ -188,7 +188,7 @@ graph LR
 
 <img width="589" height="660" alt="image" src="https://github.com/user-attachments/assets/dff54b1b-9386-40dc-aa37-20fd5e3f3937" />
 
-## Diagrama de Estados
+## Diagramas de Estados
 
 ### Diagrama 1 - Candidato
 
@@ -226,3 +226,17 @@ graph LR
 
 ![Diagrama de Estado - Voto](https://github.com/user-attachments/assets/6d503e75-96fb-488d-9a4a-51c38607e3a2)
 
+## Diagramas de Atividade
+
+### Diagrama 1 - Processo de eleição completo
+
+![01-processo-eleicao-completo](https://github.com/user-attachments/assets/8fb91eee-72e7-45c9-816f-2aab0b319527)
+
+
+### Diagrama 2 - Cadastro de Candidatos
+
+![02-cadastro-candidatos](https://github.com/user-attachments/assets/793bc917-8341-4f72-8248-fc29164aa439)
+
+### Diagrama 3 - Apuração de Resultados
+
+![03-apuracao-resultados](https://github.com/user-attachments/assets/e9d349f7-7992-4ab4-8892-40fc1f06fe94)
