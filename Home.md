@@ -228,7 +228,7 @@ graph LR
 
 ## Diagramas de Atividade
 
-### Diagrama 1 - Processo de eleição completo
+### Diagrama 1 - Processo de Eleição Completo
 
 ![01-processo-eleicao-completo](https://github.com/user-attachments/assets/8fb91eee-72e7-45c9-816f-2aab0b319527)
 
