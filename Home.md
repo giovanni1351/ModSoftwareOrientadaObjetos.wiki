@@ -240,3 +240,10 @@ graph LR
 ### Diagrama 3 - Apuração de Resultados
 
 ![03-apuracao-resultados](https://github.com/user-attachments/assets/e9d349f7-7992-4ab4-8892-40fc1f06fe94)
+
+## Diagramas de Componentes
+
+![01-arquitetura-geral](https://github.com/user-attachments/assets/7773705d-cb28-4e39-a702-38f7ffa518f3)
+
+![02-administracao-gestao](https://github.com/user-attachments/assets/ab646c4f-f030-4818-b730-1c498d1af3f0)
+
